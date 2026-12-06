@@ -1,0 +1,11 @@
+name: Daily research placeholder
+
+on:
+  workflow_dispatch:
+
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Explain next milestone
+        run: echo "Scheduled research will be added after data sources and report storage are configured."
